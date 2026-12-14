@@ -2,7 +2,7 @@
 **C**hange **P**oint detection via **V**ariable **S**election: segmentation of univariate and
 multivariate non-stationary time series with oscillatory patterns.
 
-R implementation of
+Implementation of
 
 > Bianco, N. and Cappello, L. (2026). Computationally efficient segmentation for non-stationary time
 > series with oscillatory patterns. [arXiv:2601.22999](https://arxiv.org/abs/2601.22999).
