@@ -1,13 +1,34 @@
 Package: CPVS
 Type: Package
-Title: Computationally efficient segmentation for non-stationary time series with oscillatory patterns (Bianco and Cappello, 2024)
-Version: 1.0
-Date: 2024-08-06
-Author: Nicolas Bianco
-Maintainer: Nicolas Bianco <nicolas.bianco@upf.edu>
-Description: Change point detection for non-stationary time series with oscillatory patterns using fast Bayesian variable selection. The algorithm combines the Optimistic Search algorithm (Kovacs et al., 2020: Optimistic search: Change point estimation for large-scale data via adaptive logarithmic queries) and the Bayesian Sum of Single Effect regression (Wang et al., 2020: A simple new approach to variable selection in regression, with application to genetic fine mapping). 
+Title: Change Point Detection for Oscillatory Time Series via Variable Selection
+Version: 1.1.0
+Date: 2026-12-14
+Authors@R: c(
+    person("Nicolas", "Bianco", email = "nicolas.bianco@kit.edu", role = c("aut", "cre")),
+    person("Lorenzo", "Cappello", role = "aut"))
+Description: Change point detection and parameter learning for univariate and
+    multivariate non-stationary time series with oscillatory patterns. Within
+    each segment the mean is a sum of sinusoids; discretising the frequencies
+    turns within-segment inference into Bayesian variable selection on a
+    Fourier basis, solved with a group Sum of Single Effects regression. Its
+    evidence lower bound drives an optimistic binary segmentation, and
+    candidate change points are pruned with an information criterion.
+    Implements Bianco and Cappello (2026) <doi:10.48550/arXiv.2601.22999>.
+License: GPL (>= 3)
+URL: https://github.com/whitenoise8/CPVS
+BugReports: https://github.com/whitenoise8/CPVS/issues
+Depends: R (>= 3.6.0)
 Imports: 
-    Rcpp
-LinkingTo: Rcpp, RcppArmadillo
-Depends: TSA
-RoxygenNote: 7.2.1
+    Rcpp (>= 1.0.0),
+    graphics,
+    grDevices,
+    stats
+LinkingTo: 
+    Rcpp,
+    RcppArmadillo
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = FALSE)
+RoxygenNote: 7.3.1
