@@ -25,5 +25,5 @@ remotes::install_github("whitenoise8/CPVS")
 
 ## Issues / comments
 
-Please open an [issue](https://github.com/whitenoise8/CPVS/issues) or write to
+Please open an issue or write to
 *nicolas.bianco@kit.edu*.
