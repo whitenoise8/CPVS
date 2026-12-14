@@ -18,7 +18,7 @@ inclusion probabilities.
 ## Installation
 
 ```r
-# install.packages("remotes")
+install.packages("remotes")
 remotes::install_github("whitenoise8/CPVS")
 ```
 
